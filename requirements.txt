@@ -1,0 +1,5 @@
+opencv-python mediapipe numpy pyautogui
+
+Optional: shows actual camera names on Windows
+
+pygrabber
